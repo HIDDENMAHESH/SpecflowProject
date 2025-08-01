@@ -1,0 +1,114 @@
+<test-run id="2" duration="142.3318799" testcasecount="7" total="7" passed="6" failed="0" inconclusive="1" skipped="0" result="Passed" start-time="2025-08-01T03:56:01Z" end-time="2025-08-01T03:58:44Z">
+  <test-suite type="Assembly" name="SpecFlowProject1.dll" fullname="E:\testing\SeleniumCSharp\SpecFlowProjects\SpecFlowProject1\SpecFlowProject1\bin\Debug\net6.0\SpecFlowProject1.dll" total="7" passed="6" failed="0" inconclusive="1" skipped="0" result="Passed" start-time="2025-08-01T03:56:09Z" end-time="2025-08-01T03:58:31Z" duration="142.3318799">
+    <test-suite type="TestSuite" name="SpecFlowProject1" fullname="SpecFlowProject1" total="7" passed="6" failed="0" inconclusive="1" skipped="0" result="Passed" start-time="2025-08-01T03:56:09Z" end-time="2025-08-01T03:58:31Z" duration="142.3318799">
+      <test-suite type="TestSuite" name="Features" fullname="SpecFlowProject1.Features" total="7" passed="6" failed="0" inconclusive="1" skipped="0" result="Passed" start-time="2025-08-01T03:56:09Z" end-time="2025-08-01T03:58:31Z" duration="142.3318799">
+        <test-suite type="TestFixture" name="CalculatorFeature" fullname="SpecFlowProject1.Features.CalculatorFeature" classname="SpecFlowProject1.Features.CalculatorFeature" total="1" passed="0" failed="0" inconclusive="1" skipped="0" result="Passed" start-time="2025-08-01T03:56:09Z" end-time="2025-08-01T03:57:15Z" duration="66.690294">
+          <test-case name="AddTwoNumbers" fullname="SpecFlowProject1.Features.CalculatorFeature.AddTwoNumbers" methodname="AddTwoNumbers" classname="CalculatorFeature" result="Inconclusive" start-time="2025-08-01T03:56:09Z" end-time="2025-08-01T03:57:15Z" duration="66.690294" asserts="0" seed="432061482">
+            <properties>
+              <property name="Category" value="mytag" />
+            </properties>
+            <output><![CDATA[Given the first number is 50
+-> pending: CalculatorStepDefinitions.GivenTheFirstNumberIs(50)
+And the second number is 70
+-> skipped because of previous errors
+When the two numbers are added
+-> skipped because of previous errors
+Then the result should be 120
+-> skipped because of previous errors
+
+One or more step definitions are not implemented yet.
+  CalculatorStepDefinitions.GivenTheFirstNumberIs(50)
+]]></output>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" name="WebsiteSearchFeature" fullname="SpecFlowProject1.Features.WebsiteSearchFeature" classname="SpecFlowProject1.Features.WebsiteSearchFeature" total="6" passed="6" failed="0" inconclusive="0" skipped="0" result="Passed" start-time="2025-08-01T03:57:15Z" end-time="2025-08-01T03:58:31Z" duration="75.6415859">
+          <test-case name="GoToDynamicPagination" fullname="SpecFlowProject1.Features.WebsiteSearchFeature.GoToDynamicPagination" methodname="GoToDynamicPagination" classname="WebsiteSearchFeature" result="Passed" start-time="2025-08-01T03:57:15Z" end-time="2025-08-01T03:57:23Z" duration="7.845194" asserts="0" seed="1294913222">
+            <properties>
+              <property name="Category" value="DynamicPagination" />
+            </properties>
+            <output><![CDATA[Given Open the browser
+-> done: Feature1StepDefinitions.GivenOpenTheBrowser() (0.0s)
+When Go to Practice Home Page
+-> done: Feature1StepDefinitions.WhenGoToPracticeHomePage() (0.0s)
+Then Click on Dynamic pagination Table
+-> done: Feature1StepDefinitions.ThenClickOnDynamicPaginationTable() (5.1s)
+
+]]></output>
+          </test-case>
+          <test-case name="SearchForLordGanesha(&quot;Lord Ganesha&quot;,null)" fullname="SpecFlowProject1.Features.WebsiteSearchFeature.SearchForLordGanesha(&quot;Lord Ganesha&quot;,null)" methodname="SearchForLordGanesha(&quot;Lord Ganesha&quot;,null)" classname="WebsiteSearchFeature" result="Passed" start-time="2025-08-01T03:57:23Z" end-time="2025-08-01T03:57:36Z" duration="12.535189" asserts="0" seed="816684615">
+            <properties>
+              <property name="Category" value="SearchingYoutubeDataDrivenTesting" />
+            </properties>
+            <output><![CDATA[Given Open the browser
+-> done: Feature1StepDefinitions.GivenOpenTheBrowser() (0.0s)
+When Go to Practice Home Page
+-> done: Feature1StepDefinitions.WhenGoToPracticeHomePage() (0.0s)
+Then Search for Lord Ganesha
+searchkey is: Lord Ganesha
+-> done: Feature1StepDefinitions.ThenSearchForLordGanesha("Lord Ganesha") (9.4s)
+
+]]></output>
+          </test-case>
+          <test-case name="SearchForLordGanesha(&quot;Lord Subhramanya swamy&quot;,null)" fullname="SpecFlowProject1.Features.WebsiteSearchFeature.SearchForLordGanesha(&quot;Lord Subhramanya swamy&quot;,null)" methodname="SearchForLordGanesha(&quot;Lord Subhramanya swamy&quot;,null)" classname="WebsiteSearchFeature" result="Passed" start-time="2025-08-01T03:57:36Z" end-time="2025-08-01T03:57:54Z" duration="18.4460799" asserts="0" seed="1957737787">
+            <properties>
+              <property name="Category" value="SearchingYoutubeDataDrivenTesting" />
+            </properties>
+            <output><![CDATA[Given Open the browser
+-> done: Feature1StepDefinitions.GivenOpenTheBrowser() (0.0s)
+When Go to Practice Home Page
+-> done: Feature1StepDefinitions.WhenGoToPracticeHomePage() (0.0s)
+Then Search for Lord Subhramanya swamy
+searchkey is: Lord Subhramanya swamy
+-> done: Feature1StepDefinitions.ThenSearchForLordGanesha("Lord Subhramanya ...") (15.5s)
+
+]]></output>
+          </test-case>
+          <test-case name="SearchForMaheshBabuInYoutube" fullname="SpecFlowProject1.Features.WebsiteSearchFeature.SearchForMaheshBabuInYoutube" methodname="SearchForMaheshBabuInYoutube" classname="WebsiteSearchFeature" result="Passed" start-time="2025-08-01T03:57:54Z" end-time="2025-08-01T03:58:04Z" duration="9.878872" asserts="0" seed="1056976641">
+            <properties>
+              <property name="Category" value="SearchingYoutube" />
+            </properties>
+            <output><![CDATA[Given Open the browser
+-> done: Feature1StepDefinitions.GivenOpenTheBrowser() (0.0s)
+When Go to Practice Home Page
+-> done: Feature1StepDefinitions.WhenGoToPracticeHomePage() (0.0s)
+Then Searched hero 'Mahesh Babu'
+-> done: Feature1StepDefinitions.ThenSearchFor("Mahesh Babu") (7.2s)
+
+]]></output>
+          </test-case>
+          <test-case name="SearchForTollywoodCouples" fullname="SpecFlowProject1.Features.WebsiteSearchFeature.SearchForTollywoodCouples" methodname="SearchForTollywoodCouples" classname="WebsiteSearchFeature" result="Passed" start-time="2025-08-01T03:58:04Z" end-time="2025-08-01T03:58:24Z" duration="20.337419" asserts="0" seed="1300952843">
+            <properties>
+              <property name="Category" value="SearchingNewPageOnYoutubeDataDrivenTesting" />
+            </properties>
+            <output><![CDATA[Given Open the browser
+-> done: Feature1StepDefinitions.GivenOpenTheBrowser() (0.0s)
+When Go to Practice Home Page
+-> done: Feature1StepDefinitions.WhenGoToPracticeHomePage() (0.0s)
+Then Searching good tollywood couples
+  --- table step argument ---
+  | SearchedKey | SearchedKey2 |
+  | Mahesh Babu | Mahesh       |
+  | Namratha    | Aswani       |
+-> done: Feature1StepDefinitions.ThenSearchForBestTollywoodCouples(<table>) (18.1s)
+
+]]></output>
+          </test-case>
+          <test-case name="SecondTimeGoToDynamicPagination" fullname="SpecFlowProject1.Features.WebsiteSearchFeature.SecondTimeGoToDynamicPagination" methodname="SecondTimeGoToDynamicPagination" classname="WebsiteSearchFeature" result="Passed" start-time="2025-08-01T03:58:24Z" end-time="2025-08-01T03:58:31Z" duration="6.598832" asserts="0" seed="809765189">
+            <properties>
+              <property name="Category" value="DynamicPagination" />
+            </properties>
+            <output><![CDATA[Given Open the browser
+-> done: Feature1StepDefinitions.GivenOpenTheBrowser() (0.0s)
+When Go to Practice Home Page
+-> done: Feature1StepDefinitions.WhenGoToPracticeHomePage() (0.0s)
+Then Click on Dynamic pagination Table
+-> done: Feature1StepDefinitions.ThenClickOnDynamicPaginationTable() (5.1s)
+
+]]></output>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <errors />
+  </test-suite>
+</test-run>

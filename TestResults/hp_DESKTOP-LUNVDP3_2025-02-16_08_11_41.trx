@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="8f8edd82-0cc2-4131-9df3-d703040572fe" name="hp@DESKTOP-LUNVDP3 2025-02-16 08:11:41" runUser="DESKTOP-LUNVDP3\hp" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-02-16T08:11:41.8608188+05:30" queuing="2025-02-16T08:11:41.8608193+05:30" start="2025-02-16T08:11:39.8893775+05:30" finish="2025-02-16T08:11:58.2105629+05:30" />
+  <TestSettings name="default" id="435f851a-ab3d-4fb8-9d8c-94cba2e83345">
+    <Deployment runDeploymentRoot="hp_DESKTOP-LUNVDP3_2025-02-16_08_11_41" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="1521f680-4923-4efb-97d9-acac5c31b8f2" testId="a4b76079-f23e-7232-22e8-5676ee8b691a" testName="SearchForTestersTalk" computerName="DESKTOP-LUNVDP3" duration="00:00:17.1267380" startTime="2025-02-16T08:11:40.5932126+05:30" endTime="2025-02-16T08:11:57.7199503+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1521f680-4923-4efb-97d9-acac5c31b8f2">
+      <Output>
+        <StdOut>Given Open the browser&#xD;
+-&gt; done: Feature1StepDefinition.GivenOpenTheBrowser() (1.6s)&#xD;
+When Enter the URL&#xD;
+-&gt; done: Feature1StepDefinition.WhenIGetThePageTitle() (10.0s)&#xD;
+Then Search for Testers Talk&#xD;
+-&gt; done: Feature1StepDefinition.ThenTheTitleShouldContainYouTube() (5.5s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="82f694d4-62ae-4ec6-a31b-d29f9e2154ac" testId="ecb9451f-ebff-0bbe-92a4-0995472d7258" testName="AddTwoNumbers" computerName="DESKTOP-LUNVDP3" duration="00:00:00.0348180" startTime="2025-02-16T08:11:40.5553233+05:30" endTime="2025-02-16T08:11:40.5900783+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="82f694d4-62ae-4ec6-a31b-d29f9e2154ac">
+      <Output>
+        <StdOut>Given the first number is 50&#xD;
+-&gt; pending: CalculatorStepDefinitions.GivenTheFirstNumberIs(50)&#xD;
+And the second number is 70&#xD;
+-&gt; skipped because of previous errors&#xD;
+When the two numbers are added&#xD;
+-&gt; skipped because of previous errors&#xD;
+Then the result should be 120&#xD;
+-&gt; skipped because of previous errors&#xD;
+&#xD;
+One or more step definitions are not implemented yet.&#xD;
+  CalculatorStepDefinitions.GivenTheFirstNumberIs(50)</StdOut>
+        <ErrorInfo>
+          <Message>One or more step definitions are not implemented yet.&#xD;
+  CalculatorStepDefinitions.GivenTheFirstNumberIs(50)</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="SearchForTestersTalk" storage="e:\testing\seleniumcsharp\specflowprojects\specflowproject1\specflowproject1\bin\debug\net6.0\specflowproject1.dll" id="a4b76079-f23e-7232-22e8-5676ee8b691a">
+      <Execution id="1521f680-4923-4efb-97d9-acac5c31b8f2" />
+      <TestMethod codeBase="E:\testing\SeleniumCSharp\SpecFlowProjects\SpecFlowProject1\SpecFlowProject1\bin\Debug\net6.0\SpecFlowProject1.dll" adapterTypeName="executor://nunit3testexecutor/" className="SpecFlowProject1.Features.YouTubeSeachFeatureFeature" name="SearchForTestersTalk" />
+    </UnitTest>
+    <UnitTest name="AddTwoNumbers" storage="e:\testing\seleniumcsharp\specflowprojects\specflowproject1\specflowproject1\bin\debug\net6.0\specflowproject1.dll" id="ecb9451f-ebff-0bbe-92a4-0995472d7258">
+      <Execution id="82f694d4-62ae-4ec6-a31b-d29f9e2154ac" />
+      <TestMethod codeBase="E:\testing\SeleniumCSharp\SpecFlowProjects\SpecFlowProject1\SpecFlowProject1\bin\Debug\net6.0\SpecFlowProject1.dll" adapterTypeName="executor://nunit3testexecutor/" className="SpecFlowProject1.Features.CalculatorFeature" name="AddTwoNumbers" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="a4b76079-f23e-7232-22e8-5676ee8b691a" executionId="1521f680-4923-4efb-97d9-acac5c31b8f2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ecb9451f-ebff-0bbe-92a4-0995472d7258" executionId="82f694d4-62ae-4ec6-a31b-d29f9e2154ac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="2" executed="1" passed="1" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.1.0.0: Test execution started&#xD;
+Running all tests in E:\testing\SeleniumCSharp\SpecFlowProjects\SpecFlowProject1\SpecFlowProject1\bin\Debug\net6.0\SpecFlowProject1.dll&#xD;
+   NUnit3TestExecutor discovered 2 of 2 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+Given the first number is 50&#xD;
+-&gt; pending: CalculatorStepDefinitions.GivenTheFirstNumberIs(50)&#xD;
+And the second number is 70&#xD;
+-&gt; skipped because of previous errors&#xD;
+When the two numbers are added&#xD;
+-&gt; skipped because of previous errors&#xD;
+Then the result should be 120&#xD;
+-&gt; skipped because of previous errors&#xD;
+&#xD;
+AddTwoNumbers: One or more step definitions are not implemented yet.&#xD;
+  CalculatorStepDefinitions.GivenTheFirstNumberIs(50)&#xD;
+Starting ChromeDriver 132.0.6834.159 (2d77d3fc4452661469b78f115e0aed4d71269739-refs/branch-heads/6834@{#4408}) on port 48073&#xD;
+Only local connections are allowed.&#xD;
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.&#xD;
+ChromeDriver was started successfully on port 48073.&#xD;
+Given Open the browser&#xD;
+-&gt; done: Feature1StepDefinition.GivenOpenTheBrowser() (1.6s)&#xD;
+When Enter the URL&#xD;
+-&gt; done: Feature1StepDefinition.WhenIGetThePageTitle() (10.0s)&#xD;
+Then Search for Testers Talk&#xD;
+-&gt; done: Feature1StepDefinition.ThenTheTitleShouldContainYouTube() (5.5s)&#xD;
+&#xD;
+NUnit Adapter 4.1.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
