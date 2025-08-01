@@ -58,6 +58,7 @@ namespace SpecFlowProject1.StepDefinitions
             Console.WriteLine("searchkey is: " + SearchKey);
             Thread.Sleep(5000);
             driver.FindElement(By.Name("search_query")).SendKeys(SearchKey);
+
         }
 
         //when multiple data from feature file to run in loop
